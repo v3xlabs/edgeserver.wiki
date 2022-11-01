@@ -1,0 +1,1 @@
+Due to the nature of edgeserver's architecture it is fully self-hostable and platform agnostic. All services are built to run as docker containers and horizontally scale to whatever demand might require. A guide for self-hosting is currently work in progress.
